@@ -33,3 +33,12 @@ with open("对应文件路径"，“a+”) as a:
     print(111,file=a)
 #with在写完后自动关闭文件，省的.close()了
 
+#print函数可传入的参数
+print(*objects，sep="",end="",file= ,flush=)
+'''
+*object代表可以随意传入的参数，py会把它自动打包成一个元组
+sep指定多个对象之间的分隔符，默认为空格("")，且sep只能指定为None和string类型
+end指定输出末尾附加的内容，默认为换行符“\n”，还可以传入空字符串，空格，自定义符号(逗号句号等),以及转义字符们
+file指定输出目标，可以指定文件路径，默认为sys.stdout，即屏幕
+flush指定是否立即刷新输出缓存区，默认为False
+'''

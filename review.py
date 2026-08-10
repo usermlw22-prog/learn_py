@@ -1,6 +1,3 @@
-with open("hejhkf","a+") as a:
-    print("dwhruvh",file=a)
-
-b=open("kdchjhcj","a+")
-print(111,file=b)
-b.close()
+a=int(input("请输入第一个数字"))
+b=int(input("请输入第二个数字"))
+print(a/b)
